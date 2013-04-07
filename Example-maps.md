@@ -3,5 +3,5 @@
 Please feel free to add here your own maps!
 
 * [ExMaple](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple): http://89.22.96.50/~minecraft/exmaple/
-* a small private Minecraft server: http://89.22.96.50/mcmap/
-* Modified version off the mappings software runnign for Cydonia server running Feed the Beast Ultimate: http://cydonia.co/images/worldmap
+* Small private Minecraft Server: http://89.22.96.50/mcmap/
+* Cydonia Server, running Feed the Beast Ultimate (with modified mapcrafter): http://cydonia.co/images/worldmap
