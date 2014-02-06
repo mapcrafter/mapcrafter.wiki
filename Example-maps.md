@@ -4,4 +4,4 @@ Please feel free to add here your own maps!
 * Small private Minecraft Server: http://89.22.96.50/mcmap/ and http://89.22.96.50/mcmap2/, <br />
   maps with player markers and the newest mapcrafter version
 * ESF a small community with 2 white list servers. The [map](http://sweets.otc.nu/mcmap) is updated once a day using cronjobs.
-* Private Server [Minecraft.Notsitz.info](http://mc.notsitz.info/map/#map_world/1/7/-176/-42/64) running on (m0r13/mapcrafter@a15d224b) rendering all four orientations with default texture-pack. 
+* Private Server [Minecraft.Notsitz.info](http://mc.notsitz.info/map/#map_world/1/7/-176/-42/64) running on (Version v.1.1.3-11-gf1bed93) rendering all four orientations with default texture-pack. 
