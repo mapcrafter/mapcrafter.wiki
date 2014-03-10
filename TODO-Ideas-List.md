@@ -2,7 +2,7 @@ This is my personal list of things to do or ideas of features one could implemen
 
 * ``mapcrafter_markers`` is *so slow*, make it multi threaded!
 * Solve issues with Leaflet
-* Automatically generate markers from signs (extended_config_markergen)
+* <strike>Automatically generate markers from signs (extended_config_markergen2)</strike>
 * Refactoring
   * Top-down rendermode?
     * -> a better, more flexible way to generate block images is required
