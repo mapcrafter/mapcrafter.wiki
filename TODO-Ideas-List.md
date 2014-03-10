@@ -2,9 +2,12 @@ This is my personal list of things to do or ideas of features one could implemen
 
 * Solve issues with Leaflet
 * Automatically generate markers from signs (extended_config_markergen)
-* <strike>Refactor threading</strike>
-  * <strike>Better thread-management with dynamic work distribution</strike>
-  * Maybe even multiprocessing and distributed rendering (later on...)
+* Refactoring
+  * Top-down rendermode?
+    * -> a better, more flexible way to generate block images is required
+  * <strike>Refactor threading</strike>
+    * <strike>Better thread-management with dynamic work distribution</strike>
+    * Maybe even multiprocessing and distributed rendering (later on...)
 * <strike>Add options to specify default view of every map</strike>
 * JPEG and/or Indexed PNG support to decrease the disk usage of rendered maps?
 * Implement all blocks...
