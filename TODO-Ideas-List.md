@@ -1,5 +1,6 @@
 This is my personal list of things to do or ideas of features one could implement. If you have an idea about a new feature, please add an issue/pull request.
 
+* ``mapcrafter_markers`` is *so slow*, make it multi threaded!
 * Solve issues with Leaflet
 * Automatically generate markers from signs (extended_config_markergen)
 * Refactoring
