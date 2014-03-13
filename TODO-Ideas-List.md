@@ -2,14 +2,14 @@ This is my personal list of things to do or ideas of features one could implemen
 
 * ``mapcrafter_markers`` is *so slow*, make it multi threaded!
 * Solve issues with Leaflet
-* <strike>Automatically generate markers from signs (extended_config_markergen2)</strike>
-  * Add option to hide empty signs
+* ~~Automatically generate markers from signs (extended_config_markergen2)~~
+  * ~~Add option to hide empty signs~~
 * Refactoring
   * Top-down rendermode?
     * -> a better, more flexible way to generate block images is required
-  * <strike>Refactor threading</strike>
-    * <strike>Better thread-management with dynamic work distribution</strike>
+  * ~~Refactor threading~~
+    * ~~Better thread-management with dynamic work distribution~~
     * Maybe even multiprocessing and distributed rendering (later on...)
-* <strike>Add options to specify default view of every map</strike>
+* ~~Add options to specify default view of every map~~
 * JPEG and/or Indexed PNG support to decrease the disk usage of rendered maps?
 * Implement all blocks...
