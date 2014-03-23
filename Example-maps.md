@@ -5,3 +5,4 @@ Please feel free to add here your own maps!
   maps with player markers and the newest mapcrafter version.
 * ESF a small community with 2 white list servers. The maps[[1](http://uhcmap.fubar.bz)][[2](http://esfmap.fubar.bz)] is updated once a day using cronjobs and the repository provided mapcrafter.
 * [Minecraft.Notsitz.info](http://mc.notsitz.info/map/#map_world/1/7/-176/-42/64) running on Version v.1.1.3-11-gf1bed93 rendering all four orientations with default texture-pack. 
+* [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
