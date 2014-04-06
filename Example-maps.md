@@ -1,6 +1,10 @@
 Please feel free to add here your own maps!
 
 * [ExMaple](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple): http://exmaple.mapcrafter.org
+* Some custom rendered maps:
+  * [Crafting Azeroth](http://www.minecraftforum.net/topic/997352-crafting-azeroth/): http://maps.mapcrafter.org/CraftingAzeroth
+  * [Solum](http://www.planetminecraft.com/project/solum---15k-15k-map/): http://maps.mapcrafter.org/Solum
+  * [The Earth](http://www.planetminecraft.com/project/the-recreation-of-the-earth-11500-scale/): http://maps.mapcrafter.org/TheEarth
 * Small private Minecraft Server: http://89.22.96.50/mcmap/ and http://89.22.96.50/mcmap2/, <br />
   maps with player markers and the newest mapcrafter version.
 * ESF a small community with 2 white list servers. The maps[[1](http://uhcmap.fubar.bz)][[2](http://esfmap.fubar.bz)] is updated once a day using cronjobs and the repository provided mapcrafter.
