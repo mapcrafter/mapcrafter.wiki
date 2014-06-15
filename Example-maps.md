@@ -10,3 +10,4 @@ Please feel free to add here your own maps!
 * [Minecraft.Notsitz.info](http://mc.notsitz.info/map/#map_world/1/7/-176/-42/64) running on Version **v.1.3.2** (as of 2014-04-20) rendering all four orientations with default texture-pack. 
 * [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
 * [mc.xgme.de](http://mc.xgme.de), another small private server, map is rendered using JPEGs instead of PNGs
+* [Minecraft AWESOME!](http://voxel.ffsit.net/map/#world3map), with a fairly large map
