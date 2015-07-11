@@ -10,4 +10,4 @@ Please feel free to add here your own maps!
 * [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
 * [mc.xgme.de](http://mc.xgme.de/index.php?path=map), another small private server, map is rendered using JPEGs instead of PNGs
 * [Minecraft AWESOME!](http://voxel.ffsit.net/map/#world3map), with a fairly large map
-* [lancer.serveminecraft.net](http://lancer.serveminecraft.net/), private server running vanilla Minecraft 1.8.3 & mapcrafter 1.5.4. Map is updated daily.
+* [lancer.serveminecraft.net](http://lancer.serveminecraft.net/), private server running vanilla Minecraft 1.8.7 & mapcrafter 1.5.4. Map is updated daily.
