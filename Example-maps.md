@@ -11,3 +11,4 @@ Please feel free to add here your own maps!
 * [mc.xgme.de](http://mc.xgme.de/index.php?path=map), another small private server, map is rendered using JPEGs instead of PNGs
 * [Minecraft AWESOME!](http://voxel.ffsit.net/map/#world3map), with a fairly large map
 * [lancer.serveminecraft.net](http://lancer.serveminecraft.net/), private server running vanilla Minecraft 1.8.7 & mapcrafter 1.5.4. Map is updated daily.
+* [Seecraft](http://seecraft.seenet.ca/), a small private server running whatever's new and cool. Map renders every six hours. Includes player markers with skin icons.
