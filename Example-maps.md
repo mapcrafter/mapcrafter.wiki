@@ -5,6 +5,7 @@ Please feel free to add here your own maps!
   * [Crafting Azeroth](http://www.minecraftforum.net/topic/997352-crafting-azeroth/): http://maps.mapcrafter.org/CraftingAzeroth
   * [Solum](http://www.planetminecraft.com/project/solum---15k-15k-map/): http://maps.mapcrafter.org/Solum
   * [The Earth](http://www.planetminecraft.com/project/the-recreation-of-the-earth-11500-scale/): http://maps.mapcrafter.org/TheEarth
+* [Kottcraft](https://kottcraft.kottnet.net/map) used a vanilla setup of Mapcrafter with a Python script to generate markers for player-owned cities and teleportation locations ("warps").
 * [mc.yellow-ray.de](http://mc.yellow-ray.de), my small private Minecraft server map with player markers and the newest Mapcrafter version ([older maps](http://mc.yellow-ray.de/maps/old))
 * [Minecraft.Notsitz.info](http://mc.notsitz.info/map/) running on Version **v.1.5.4** (v.1.5.4-15-g0ff0efa, as of 2015-08-24) rendering all four orientations with default texture-pack. 
 * [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
