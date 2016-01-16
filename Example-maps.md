@@ -14,3 +14,4 @@ Please feel free to add here your own maps!
 * [Minecraft AWESOME!](http://voxel.ffsit.net/map/#world3map), with a fairly large map
 * [Minecraft.Notsitz.info](http://mc.notsitz.info/map/) running on Version **v.1.5.4** (v.1.5.4-15-g0ff0efa, as of 2015-08-24) rendering all four orientations with default texture-pack.
 * [Seecraft](http://seecraft.seenet.ca/), a small private server running whatever's new and cool. Map renders every six hours. Includes player markers with skin icons.
+* [Wurstmineberg](https://map.wurstmineberg.de/) uses [their API](https://github.com/wurstmineberg/api.wurstmineberg.de) combined with [their fork of mapcrafter-playermarkers](https://github.com/wurstmineberg/mapcrafter-playermarkers) for live player position updates for a vanilla snapshot server.
