@@ -3,7 +3,6 @@ Please feel free to add here your own maps!
 * [ExMaple](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple): http://exmaple.mapcrafter.org
 * Some custom rendered maps:
   * [Crafting Azeroth](http://www.minecraftforum.net/topic/997352-crafting-azeroth/): http://maps.mapcrafter.org/CraftingAzeroth
-  * [Solum](http://www.planetminecraft.com/project/solum---15k-15k-map/): http://maps.mapcrafter.org/Solum
   * [The Earth](http://www.planetminecraft.com/project/the-recreation-of-the-earth-11500-scale/): http://maps.mapcrafter.org/TheEarth
 
 * [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
