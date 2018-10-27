@@ -5,7 +5,7 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 ## Minecraft 1.13 Maps
 
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
-* TODO - Murray's Mapcrafter test worlds. Config files available. 
+* [Murray's Mapcrafter test world](https://minecraft.ligos.net/worlds/Mapcrafter_Test/index.html). Used for screenshots throughout Mapcrafter documentation. Config files available. 
 
 ## Pre-1.13 Maps
 
