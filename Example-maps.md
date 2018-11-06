@@ -6,6 +6,7 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
 * [Murray's Mapcrafter test world](https://minecraft.ligos.net/worlds/Mapcrafter_Test/index.html). Used for screenshots throughout Mapcrafter documentation. Config files available. 
+* [Miners united](https://game.refused.net/map/). Map by [@shelterx](https://github.com/shelterx) and friends. A map that's been around since early 2011. Upgraded twice, once from mcr to anvil format, then to the new to 1.13 format.
 
 ## Pre-1.13 Maps
 
