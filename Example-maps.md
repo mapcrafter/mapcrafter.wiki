@@ -7,6 +7,7 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
 * [Murray's Mapcrafter test world](https://minecraft.ligos.net/worlds/Mapcrafter_Test/index.html). Used for screenshots throughout Mapcrafter documentation. Config files available. 
 * [Miners united](https://game.refused.net/map/). Map by [@shelterx](https://github.com/shelterx) and friends. A map that's been around since early 2011. Upgraded twice, once from mcr to anvil format, then to the new to 1.13 format.
+* [map.akaria.q1z.net](https://map.akaria.q1z.net), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
 
 ## Pre-1.13 Maps
 
@@ -22,7 +23,6 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 ## Maps with Errors
 
 * **403 Error** [ExMaple](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple): http://exmaple.mapcrafter.org
-* **No Response** [map.akaria.org](https://map.akaria.org), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
 * **503 Error** [craft.gr4yweb.de](http://craft.gr4yweb.de), a small private server by [gr4y](http://github.com/gr4y) with markers and player markers. mapcrafter renders all four orientations with default resource pack and gets regenerated every 30 minutes via cronjob.
 * **No Response** [lancer.serveminecraft.net](http://lancer.serveminecraft.net/), private server running vanilla Minecraft 1.8.7 & mapcrafter 1.5.4. Map is updated daily.
 * **Redirects to DNS Holding Page** [Minecraft AWESOME!](http://voxel.ffsit.net/map/#world3map), with a fairly large map
