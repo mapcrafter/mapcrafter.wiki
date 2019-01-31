@@ -8,6 +8,7 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 * [Murray's Mapcrafter test world](https://minecraft.ligos.net/worlds/Mapcrafter_Test/index.html). Used for screenshots throughout Mapcrafter documentation. Config files available. 
 * [Miners united](https://game.refused.net/map/). Map by [@shelterx](https://github.com/shelterx) and friends. A map that's been around since early 2011. Upgraded twice, once from mcr to anvil format, then to the new to 1.13 format.
 * [map.akaria.q1z.net](https://map.akaria.q1z.net), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
+* [Library World](http://btekulve.net/LibraryMap/) My family's very large and very long running creative server with isometric, top-down, and cave views. Texture size is 12 and tile width is 5.
 
 ## Pre-1.13 Maps
 
