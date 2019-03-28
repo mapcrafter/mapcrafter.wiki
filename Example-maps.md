@@ -4,6 +4,8 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 
 ## Minecraft 1.14 Maps
 
+* [Map of PhoenixCraft](https://www.25a0.com/html/phoenixcraft/), a small private server by [@25A0](https://github.com/25A0) and friends. The map features clickable markers, a fullscreen button, compact marker controls, and other customisations. [This crude patch](https://gist.github.com/25A0/0363e8b7128b365cde65cec609ac6e55) was used to make Mapcrafter work with 1.14 snapshots.
+
 ## Minecraft 1.13 Maps
 
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
