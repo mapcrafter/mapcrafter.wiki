@@ -2,6 +2,8 @@ Please feel free to add here your own maps! Show off the greatness of both your 
 
 Please let everyone know if your Mapcrafter config files are available or not. Seeing both maps and Mapcrafter configs can help new Mapcrafter users get started.
 
+## Minecraft 1.14 Maps
+
 ## Minecraft 1.13 Maps
 
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
