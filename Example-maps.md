@@ -5,13 +5,13 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 ## Minecraft 1.14 Maps
 
 * [Map of PhoenixCraft](https://www.25a0.com/html/phoenixcraft/), a small private server by [@25A0](https://github.com/25A0) and friends. The map features clickable markers, a fullscreen button, compact marker controls, and other customisations. [This crude patch](https://gist.github.com/25A0/0363e8b7128b365cde65cec609ac6e55) was used to make Mapcrafter work with 1.14 snapshots.
+* [map.akaria.q1z.net](https://map.akaria.q1z.net), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
 
 ## Minecraft 1.13 Maps
 
 * [minecraft.ligos.net](https://minecraft.ligos.net/worlds/index.html). Worlds hosted by [@ligos](https://github.com/ligos), where I play Minecraft with my kids. Updates every week or two. Config files available.
 * [Murray's Mapcrafter test world](https://minecraft.ligos.net/worlds/Mapcrafter_Test/index.html). Used for screenshots throughout Mapcrafter documentation. Config files available. 
 * [Miners united](https://game.refused.net/map/). Map by [@shelterx](https://github.com/shelterx) and friends. A map that's been around since early 2011. Upgraded twice, once from mcr to anvil format, then to the new to 1.13 format.
-* [map.akaria.q1z.net](https://map.akaria.q1z.net), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
 * [Library World](http://btekulve.net/LibraryMap/) My family's very large and very long running creative server with isometric, top-down, and cave views. Texture size is 12 and tile width is 5.
 
 ## Pre-1.13 Maps
