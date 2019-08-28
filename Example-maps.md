@@ -4,7 +4,7 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 
 ## Minecraft 1.14 Maps
 
-* [Map of PhoenixCraft](https://www.25a0.com/pcd/), a small private server by [@25A0](https://github.com/25A0) and friends. The map features clickable markers, a fullscreen button, compact marker controls, and other customisations. [This crude patch](https://gist.github.com/25A0/0363e8b7128b365cde65cec609ac6e55) was used to make Mapcrafter work with 1.14 snapshots.
+* [Map of PhoenixCraft](https://www.25a0.org/pcd/), a small private server by [@25A0](https://github.com/25A0) and friends. The map features clickable markers, a fullscreen button, compact marker controls, and other customisations. [This crude patch](https://gist.github.com/25A0/0363e8b7128b365cde65cec609ac6e55) was used to make Mapcrafter work with 1.14 snapshots.
 * [map.akaria.q1z.net](https://map.akaria.q1z.net), a semi-private server with a big map by [seeseekey](http://github.com/seeseekey) with markers and teleporter markers. Multiple views (isometric / top-down) and different dimensions (overworld, nether, end) with day, night and cave rendering and texture size 16 for more details.
 * [Serveur de Maître Beulette](http://maitrebeulette.fr/map/#map_world/0/7/-1997/1005/64), a small server managed by Patator_ and @beulette, totally vanilla in survival mode.
 
