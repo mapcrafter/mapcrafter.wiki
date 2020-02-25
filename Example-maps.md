@@ -2,6 +2,10 @@ Please feel free to add here your own maps! Show off the greatness of both your 
 
 Please let everyone know if your Mapcrafter config files are available or not. Seeing both maps and Mapcrafter configs can help new Mapcrafter users get started.
 
+## Minecraft 1.15 Maps
+
+* [Map of Confusion](https://map.confusion.pt/), a semi-private, vanilla server with markers. Updates every hour. Views available: isometric day/night and topdown. Total render is ~90gb. Uses custom docker build for 1.15 (thanks to [miclav](https://github.com/mapcrafter/mapcrafter/pull/348) for updating mapcrafter to 1.15) with some features added. Available [here](https://hub.docker.com/r/dinip/mapcrafter) (docker pull dinip/mapcrafter:world115).
+
 ## Minecraft 1.14 Maps
 
 * [Map of PhoenixCraft](https://www.25a0.org/pcd/), a small private server by [@25A0](https://github.com/25A0) and friends. The map features clickable markers, a fullscreen button, compact marker controls, and other customisations. [This crude patch](https://gist.github.com/25A0/0363e8b7128b365cde65cec609ac6e55) was used to make Mapcrafter work with 1.14 snapshots.
