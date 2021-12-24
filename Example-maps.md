@@ -2,6 +2,10 @@ Please feel free to add here your own maps! Show off the greatness of both your 
 
 Please let everyone know if your Mapcrafter config files are available or not. Seeing both maps and Mapcrafter configs can help new Mapcrafter users get started.
 
+## Minecraft 1.16 Maps
+
+* [YnF](https://ynfmap.ycao.top) A private 1.16.5 server. Rendered using [GitHub Actions](https://github.com/ynf-mc/ynf-render) daily using miclav’s [fork](https://github.com/miclav/mapcrafter).
+
 ## Minecraft 1.15 Maps
 
 * [Map of Confusion](https://map.confusion.pt/), a semi-private, vanilla server with markers by [Dinip](https://github.com/Dinip/). Updates every hour. Views available: isometric day/night and topdown. Total render is ~90gb. Uses custom docker build for 1.15 (thanks to [miclav](https://github.com/mapcrafter/mapcrafter/pull/348) for updating mapcrafter to 1.15) with some features added. Available [here](https://hub.docker.com/r/dinip/mapcrafter) (docker pull dinip/mapcrafter:world115).
@@ -30,7 +34,6 @@ Please let everyone know if your Mapcrafter config files are available or not. S
 * [Kottcraft](https://kottcraft.kottnet.net/map) uses a vanilla setup of Mapcrafter with a Python script to generate markers for player-owned cities and teleportation locations ("warps").
 * [mc.yellow-ray.de](http://mc.yellow-ray.de), my small private Minecraft server map with player markers and the newest Mapcrafter version ([older maps](http://mc.yellow-ray.de/maps/old))
 * [Wurstmineberg](https://map.wurstmineberg.de/) uses [their API](https://github.com/wurstmineberg/api.wurstmineberg.de) combined with [their fork of mapcrafter-playermarkers](https://github.com/wurstmineberg/mapcrafter-playermarkers) for live player position updates for a vanilla snapshot server.
-* [YnF](https://ynfmap.ycao.top/) A private 1.12.2 server. Rendered using GitHub Action every 00:00 UTC.
 
 
 ## Maps with Errors
